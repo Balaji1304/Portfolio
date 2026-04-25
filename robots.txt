@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://balajiloganathan1304.netlify.app/sitemap.xml

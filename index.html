@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Loganathan — Agentic AI Engineer & AI Automation Expert</title>
+    <meta name="description" content="Portfolio of Balaji Loganathan — Agentic AI Engineer, AI Automation Expert, and Full Stack Developer based in Germany. Building intelligent systems with AI agents, MCP protocols, and automation pipelines.">
+    <meta name="keywords" content="Agentic AI, AI Automation, Full Stack Developer, MCP Server, AI Engineer, Portfolio, LangChain, React, Node.js">
+    <meta name="author" content="Balaji Loganathan">
+    <meta property="og:title" content="Balaji Loganathan — Agentic AI Engineer">
+    <meta property="og:description" content="Building intelligent systems with AI agents, automation pipelines, and full-stack engineering.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Balaji Loganathan — Agentic AI Engineer">
+    <meta name="twitter:description" content="Building intelligent systems with AI agents, automation pipelines, and full-stack engineering.">
+    <link rel="canonical" href="https://balajiloganathan1304.netlify.app/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E◈%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Balaji Loganathan",
+        "jobTitle": "Agentic AI Engineer & AI Automation Expert",
+        "description": "CS student in Germany building AI agents, MCP servers, and full-stack systems.",
+        "url": "https://balajiloganathan1304.netlify.app",
+        "sameAs": [
+            "https://github.com/Balaji1304",
+            "https://www.linkedin.com/in/balajiloganathan1304"
+        ],
+        "knowsAbout": ["AI Agents", "MCP Protocol", "LangChain", "Full Stack Development", "React", "Node.js", "Python"],
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Westfälische Hochschule", "address": "Gelsenkirchen, Germany" },
+            { "@type": "CollegeOrUniversity", "name": "PSG Institute of Advanced Studies", "address": "India" }
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Ambient particle background -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="nav" aria-label="Main navigation">
+        <div class="nav-logo">
+            <span class="nav-logo-symbol">◈</span>
+            <span class="nav-logo-text">BL</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#terminal" class="nav-link" data-section="terminal">Terminal</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+        <div class="nav-cta">
+            <a href="#contact" class="nav-btn">Let's Talk</a>
+        </div>
+        <button class="nav-mobile-toggle" id="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="#hero" class="mobile-link" data-section="hero">Home</a>
+        <a href="#about" class="mobile-link" data-section="about">About</a>
+        <a href="#experience" class="mobile-link" data-section="experience">Experience</a>
+        <a href="#skills" class="mobile-link" data-section="skills">Skills</a>
+        <a href="#projects" class="mobile-link" data-section="projects">Projects</a>
+        <a href="#terminal" class="mobile-link" data-section="terminal">Terminal</a>
+        <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+    </div>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- HERO SECTION -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-badge scroll-reveal">
+                <span class="badge-dot"></span>
+                <span>Available for Werkstudent & Internship Roles</span>
+            </div>
+            <h1 class="hero-title scroll-reveal">
+                <span class="hero-line hero-line-1">Balaji</span>
+                <span class="hero-line hero-line-2">Loganathan</span>
+            </h1>
+            <div class="hero-subtitle-container scroll-reveal">
+                <div class="hero-terminal-line">
+                    <span class="terminal-prompt">$</span>
+                    <span class="typed-text" id="typed-hero"></span>
+                    <span class="terminal-cursor">▊</span>
+                </div>
+            </div>
+            <p class="hero-description scroll-reveal">
+                I build <strong>AI agents</strong> that automate complex workflows, 
+                <strong>MCP servers</strong> that bridge AI to real tools, and 
+                <strong>full-stack systems</strong> that scale. CS student in Germany, 
+                shipping products that think.
+            </p>
+            <div class="hero-cta scroll-reveal">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                </a>
+                <a href="AI%20CV.pdf" download class="btn btn-ghost" id="download-cv-btn" aria-label="Download CV as PDF">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    <span>Download CV</span>
+                </a>
+                <a href="https://github.com/Balaji1304" target="_blank" rel="noopener" class="btn btn-ghost" aria-label="View GitHub profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    <span>GitHub</span>
+                </a>
+            </div>
+            <div class="hero-stats scroll-reveal">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="18">0</span>
+                    <span class="stat-label">Repositories</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="9">0</span>
+                    <span class="stat-label">AI Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span>
+                    <span class="stat-label">Languages</span>
+                </div>
+            </div>
+        </div>
+        <!-- Floating 3D objects via CSS -->
+        <div class="hero-visual" aria-hidden="true">
+            <div class="floating-card fc-1 scroll-reveal">
+                <div class="fc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></div>
+                <div class="fc-text">AI Agents</div>
+            </div>
+            <div class="floating-card fc-2 scroll-reveal">
+                <div class="fc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                <div class="fc-text">Automation</div>
+            </div>
+            <div class="floating-card fc-3 scroll-reveal">
+                <div class="fc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+                <div class="fc-text">MCP Protocol</div>
+            </div>
+            <div class="floating-card fc-4 scroll-reveal">
+                <div class="fc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <div class="fc-text">Security</div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ABOUT SECTION -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="about" class="section about-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">01 — About</span>
+                <h2 class="section-title">The Engineer Behind<br>the Algorithms</h2>
+            </div>
+            <div class="about-grid">
+                <!-- Student ID Card -->
+                <div class="neumorph-card id-card scroll-reveal slide-right">
+                    <div class="card-header-strip"></div>
+                    <div class="id-card-content">
+                        <div class="id-photo">
+                            <div class="id-photo-placeholder">
+                                <span>BL</span>
+                            </div>
+                        </div>
+                        <div class="id-info">
+                            <div class="id-name">Balaji Loganathan</div>
+                            <div class="id-title">B.Sc. Informatik (Computer Science)</div>
+                            <div class="id-detail">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                Herne, Germany
+                            </div>
+                            <div class="id-detail">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                                Westfälische Hochschule
+                            </div>
+                            <div class="id-detail">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                                Exchange Student (IGCHE)
+                            </div>
+                            <div class="id-languages">
+                                <span class="lang-tag"><span class="lang-code">EN</span> English</span>
+                                <span class="lang-tag"><span class="lang-code">DE</span> Deutsch (C1)</span>
+                                <span class="lang-tag"><span class="lang-code">TA</span> தமிழ்</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="id-barcode">
+                        <div class="barcode-lines"></div>
+                        <span>BALA-1304-DE-2026</span>
+                    </div>
+                </div>
+
+                <!-- About Text -->
+                <div class="about-text-block scroll-reveal slide-left">
+                    <div class="about-text">
+                        <p>
+                            I'm a Computer Science student at <strong>Westfälische Hochschule</strong> in Germany — 
+                            part of the Indo-German Centre for Higher Education (IGCHE) dual-program with 
+                            <strong>PSG Institute of Advanced Studies</strong> — who <strong>learns by building real systems</strong>.
+                        </p>
+                        <p>
+                            My focus sits at the intersection of <strong>AI agent architecture</strong>, 
+                            <strong>workflow automation</strong>, and <strong>backend-heavy engineering</strong>. 
+                            I'm currently exploring how AI agents, automation pipelines, and distributed systems 
+                            can work together in practical products.
+                        </p>
+                        <p>
+                            I actively experiment with <strong>ChatGPT, GitHub Copilot, Cursor IDE, and n8n</strong> 
+                            to speed up idea-to-product cycles. I don't just use AI — I build the infrastructure 
+                            that makes AI agents useful.
+                        </p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+                            <div>
+                                <strong>Builder Mindset</strong>
+                                <span>18+ projects shipped, from MCP servers to mobile apps</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                            <div>
+                                <strong>Global Perspective</strong>
+                                <span>Trilingual (EN, DE, TA) — bridging cultures through code</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg></div>
+                            <div>
+                                <strong>AI-Native Workflow</strong>
+                                <span>Multi-agent workspace architectures, AI-assisted dev pipelines</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="experience" class="section experience-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">02 — Experience</span>
+                <h2 class="section-title">Background<br>& Journey</h2>
+                <p class="section-subtitle">Professional experience & academic foundation</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Work Experience Label -->
+                <div class="timeline-label scroll-reveal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    <span>WORK EXPERIENCE</span>
+                </div>
+
+                <!-- Role 1 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Oct 2025 — Present</div>
+                        <h3 class="timeline-role">Full-Stack Development Intern</h3>
+                        <div class="timeline-company">SRI Ethiraja Technologies · India</div>
+                        <ul class="timeline-details">
+                            <li>Analyzed & optimized business processes within a CRM system</li>
+                            <li>Built frontend features with React & backend APIs with Node.js/Express in close collaboration with stakeholders</li>
+                            <li>Automated workflows — notifications, ticketing, order processes</li>
+                            <li>Developed KPI dashboards for data-driven decision making</li>
+                            <li>Identified inefficient processes & proposed scalable solutions</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Aug 2024 — Oct 2025</div>
+                        <h3 class="timeline-role">Software Development Analyst</h3>
+                        <div class="timeline-company">SRI Ethiraja Technologies · India</div>
+                        <ul class="timeline-details">
+                            <li>Requirements analysis & support throughout the full software development lifecycle</li>
+                            <li>Collaborated in agile Scrum team for CRM feature development</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tech-tag">Requirements</span>
+                            <span class="tech-tag">Scrum</span>
+                            <span class="tech-tag">SDLC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Label -->
+                <div class="timeline-label scroll-reveal" style="margin-top: 48px;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    <span>EDUCATION</span>
+                </div>
+
+                <!-- Edu 1 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker marker-edu"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 — Present</div>
+                        <h3 class="timeline-role">B.Sc. Informatik (Computer Science)</h3>
+                        <div class="timeline-company">Westfälische Hochschule · Gelsenkirchen, Germany</div>
+                        <ul class="timeline-details">
+                            <li>International Credit-Transfer Program (IGCHE cooperation)</li>
+                            <li>Focus: Software Engineering, Distributed Systems, Software Development</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Edu 2 -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker marker-edu"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 — 2025</div>
+                        <h3 class="timeline-role">B.E. Computer Science</h3>
+                        <div class="timeline-company">PSG Institute of Advanced Studies · India</div>
+                        <ul class="timeline-details">
+                            <li>Focus: Software Engineering, Data Structures & Algorithms, Operating Systems</li>
+                            <li>Indo-German dual-education partnership program</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SKILLS SECTION — Control Panel -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="skills" class="section skills-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">03 — Skills</span>
+                <h2 class="section-title">Control Panel</h2>
+                <p class="section-subtitle">Technologies powering my automation stack</p>
+            </div>
+            <div class="control-panel scroll-reveal">
+                <!-- Panel Header -->
+                <div class="panel-header">
+                    <div class="panel-led led-green"></div>
+                    <div class="panel-led led-amber"></div>
+                    <span class="panel-label">SYSTEM STATUS: OPERATIONAL</span>
+                    <div class="panel-led led-green"></div>
+                </div>
+
+                <!-- Skill Categories -->
+                <div class="skill-groups">
+                    <!-- AI & Agents -->
+                    <div class="skill-group">
+                        <div class="group-label">
+                            <div class="group-indicator"></div>
+                            AI, ML & AGENTIC SYSTEMS
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-switch active" data-skill="MCP Protocol">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">MCP Protocol</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="LLM Integration">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">LLM Integration</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="AI Agents">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">AI Agents</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="LangChain">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">LangChain</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Prompt Engineering">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Prompt Eng.</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="RAG">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">RAG</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Hugging Face">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Hugging Face</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-group">
+                        <div class="group-label">
+                            <div class="group-indicator"></div>
+                            FRONTEND
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-switch active" data-skill="React">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">React</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="React Native">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">React Native</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="TypeScript">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">TypeScript</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Next.js">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Next.js</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Tailwind CSS">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Tailwind</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Vue.js">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Vue.js</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-group">
+                        <div class="group-label">
+                            <div class="group-indicator"></div>
+                            BACKEND & DATA
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-switch active" data-skill="Node.js">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Node.js</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Python">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Python</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="PostgreSQL">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">PostgreSQL</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="MongoDB">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">MongoDB</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Firebase">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Firebase</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Docker">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Docker</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="REST APIs">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-group">
+                        <div class="group-label">
+                            <div class="group-indicator"></div>
+                            TOOLS & PLATFORMS
+                        </div>
+                        <div class="toggle-row">
+                            <div class="toggle-switch active" data-skill="Git/GitHub">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Git/GitHub</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="AWS">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">AWS</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="n8n">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">n8n</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="CI/CD">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">CI/CD</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Scrum">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Scrum</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Nmap">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Nmap</span>
+                            </div>
+                            <div class="toggle-switch active" data-skill="Netlify">
+                                <div class="switch-track"><div class="switch-thumb"></div></div>
+                                <span class="switch-label">Netlify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analog Meters -->
+                <div class="meters-row">
+                    <div class="analog-meter">
+                        <div class="meter-display">
+                            <svg viewBox="0 0 120 80" class="meter-svg">
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="4"/>
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="url(#meter-grad-1)" stroke-width="4" stroke-dasharray="147" stroke-dashoffset="22" class="meter-fill" data-percent="85"/>
+                                <line x1="60" y1="70" x2="60" y2="25" stroke="#c0c0c0" stroke-width="2" class="meter-needle" data-angle="85"/>
+                                <circle cx="60" cy="70" r="4" fill="#999"/>
+                                <defs>
+                                    <linearGradient id="meter-grad-1" x1="0%" y1="0%" x2="100%"><stop offset="0%" stop-color="#999"/><stop offset="100%" stop-color="#eee"/></linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="meter-label">Frontend</div>
+                        <div class="meter-value">85%</div>
+                    </div>
+                    <div class="analog-meter">
+                        <div class="meter-display">
+                            <svg viewBox="0 0 120 80" class="meter-svg">
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="4"/>
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="url(#meter-grad-2)" stroke-width="4" stroke-dasharray="147" stroke-dashoffset="15" class="meter-fill" data-percent="90"/>
+                                <line x1="60" y1="70" x2="60" y2="25" stroke="#c0c0c0" stroke-width="2" class="meter-needle" data-angle="90"/>
+                                <circle cx="60" cy="70" r="4" fill="#999"/>
+                                <defs>
+                                    <linearGradient id="meter-grad-2" x1="0%" y1="0%" x2="100%"><stop offset="0%" stop-color="#aaa"/><stop offset="100%" stop-color="#fff"/></linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="meter-label">Backend</div>
+                        <div class="meter-value">90%</div>
+                    </div>
+                    <div class="analog-meter">
+                        <div class="meter-display">
+                            <svg viewBox="0 0 120 80" class="meter-svg">
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="4"/>
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="url(#meter-grad-3)" stroke-width="4" stroke-dasharray="147" stroke-dashoffset="7" class="meter-fill" data-percent="95"/>
+                                <line x1="60" y1="70" x2="60" y2="25" stroke="#e0e0e0" stroke-width="2" class="meter-needle" data-angle="95"/>
+                                <circle cx="60" cy="70" r="4" fill="#bbb"/>
+                                <defs>
+                                    <linearGradient id="meter-grad-3" x1="0%" y1="0%" x2="100%"><stop offset="0%" stop-color="#bbb"/><stop offset="100%" stop-color="#fff"/></linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="meter-label">AI / Agents</div>
+                        <div class="meter-value">95%</div>
+                    </div>
+                    <div class="analog-meter">
+                        <div class="meter-display">
+                            <svg viewBox="0 0 120 80" class="meter-svg">
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="4"/>
+                                <path d="M 15 70 A 50 50 0 0 1 105 70" fill="none" stroke="url(#meter-grad-4)" stroke-width="4" stroke-dasharray="147" stroke-dashoffset="29" class="meter-fill" data-percent="80"/>
+                                <line x1="60" y1="70" x2="60" y2="25" stroke="#b0b0b0" stroke-width="2" class="meter-needle" data-angle="80"/>
+                                <circle cx="60" cy="70" r="4" fill="#888"/>
+                                <defs>
+                                    <linearGradient id="meter-grad-4" x1="0%" y1="0%" x2="100%"><stop offset="0%" stop-color="#888"/><stop offset="100%" stop-color="#ddd"/></linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="meter-label">DevOps</div>
+                        <div class="meter-value">80%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- PROJECTS SECTION — File Cabinet -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="projects" class="section projects-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">04 — Projects</span>
+                <h2 class="section-title">Project Archive</h2>
+                <p class="section-subtitle">Each folder tells a story of problem → solution</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: Kali MCP Server -->
+                <div class="project-folder scroll-reveal" data-index="1">
+                    <div class="folder-tab">
+                        <span class="folder-index">01</span>
+                        <span class="folder-status">● FEATURED</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">AI Agent + Security</span>
+                                <span class="folder-date">Apr 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">Kali MCP Server</h3>
+                        <p class="folder-description">
+                            AI agent that connects Claude to Nmap, Metasploit & SQLmap via MCP protocol — 
+                            with automated pentest workflows and AI-powered vulnerability detection.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">MCP Protocol</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Claude AI</span>
+                            <span class="tech-tag">Nmap</span>
+                            <span class="tech-tag">Metasploit</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/Kali-MCP-Server" target="_blank" rel="noopener" class="folder-link" aria-label="View Kali MCP Server source code on GitHub">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: TankerGo -->
+                <div class="project-folder scroll-reveal" data-index="2">
+                    <div class="folder-tab">
+                        <span class="folder-index">02</span>
+                        <span class="folder-status">● ACTIVE</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">Full-Stack Platform</span>
+                                <span class="folder-date">Apr 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">TankerGo</h3>
+                        <p class="folder-description">
+                            Multi-agent fleet management platform with driver app, real-time tracking, 
+                            route optimization, and analytics dashboards. Built with 6-workspace architecture.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Multi-Agent</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/TankerGo" target="_blank" rel="noopener" class="folder-link" aria-label="View TankerGo source code on GitHub">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: AI Software Dev Agent -->
+                <div class="project-folder scroll-reveal" data-index="3">
+                    <div class="folder-tab">
+                        <span class="folder-index">03</span>
+                        <span class="folder-status">● RESEARCH</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">AI Research</span>
+                                <span class="folder-date">Apr 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">AI Software Dev Agent System</h3>
+                        <p class="folder-description">
+                            Agent-based system supporting requirements, design, code generation, and test case creation 
+                            through specialized AI agents. Comparing prompt strategies and analyzing AI output quality.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">AI Agents</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Prompt Eng.</span>
+                        </div>
+                        <div class="folder-actions">
+                            <span class="folder-link folder-link-wip">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                In Progress
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: AI Business Process Automation -->
+                <div class="project-folder scroll-reveal" data-index="4">
+                    <div class="folder-tab">
+                        <span class="folder-index">04</span>
+                        <span class="folder-status">● ACTIVE</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">AI Automation</span>
+                                <span class="folder-date">Sep 2025</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">AI Business Process Automation</h3>
+                        <p class="folder-description">
+                            Digitization of traditional business processes using n8n, Firebase, and WhatsApp API. 
+                            Automated lead qualification, follow-ups & invoicing — reducing manual tasks by ~40-60%.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">n8n</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">WhatsApp API</span>
+                            <span class="tech-tag">Node.js</span>
+                        </div>
+                        <div class="folder-actions">
+                            <span class="folder-link folder-link-wip">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                In Progress
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: FridgeChef -->
+                <div class="project-folder scroll-reveal" data-index="5">
+                    <div class="folder-tab">
+                        <span class="folder-index">05</span>
+                        <span class="folder-status">● DEPLOYED</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">AI Mobile App</span>
+                                <span class="folder-date">Jan 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">FridgeChef</h3>
+                        <p class="folder-description">
+                            React Native app with AI-powered camera scan for fridge contents, 
+                            intelligent recipe generation, and pantry management. Deployed on Netlify.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">TypeScript</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/FridgeChef" target="_blank" rel="noopener" class="folder-link" aria-label="View FridgeChef source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                            <a href="https://fridgekoch.netlify.app" target="_blank" rel="noopener" class="folder-link folder-link-live" aria-label="View FridgeChef live demo">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Ancient Tamil Translator -->
+                <div class="project-folder scroll-reveal" data-index="6">
+                    <div class="folder-tab">
+                        <span class="folder-index">06</span>
+                        <span class="folder-status">● COMPLETE</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">Multimodal AI</span>
+                                <span class="folder-date">Oct 2025</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">Ancient Tamil Translator</h3>
+                        <p class="folder-description">
+                            Multimodal AI web application that converts ancient Tamil manuscripts 
+                            into readable modern text using computer vision and NLP pipelines.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Multimodal AI</span>
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">Computer Vision</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/Ancient-Tamil-Manuscript-Translator" target="_blank" rel="noopener" class="folder-link" aria-label="View Ancient Tamil Translator source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: SET CRM -->
+                <div class="project-folder scroll-reveal" data-index="7">
+                    <div class="folder-tab">
+                        <span class="folder-index">07</span>
+                        <span class="folder-status">● COMPLETE</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">Full-Stack SaaS</span>
+                                <span class="folder-date">Mar 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">SET CRM Dashboard</h3>
+                        <p class="folder-description">
+                            Full-stack CRM dashboard with analytics, customer management, 
+                            billing workflows, and predictive insights built on the MERN stack.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/SET-CRM-main-for-netli" target="_blank" rel="noopener" class="folder-link" aria-label="View SET CRM source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                            <a href="https://blackenginecrm.netlify.app/" target="_blank" rel="noopener" class="folder-link folder-link-live" aria-label="View SET CRM live demo">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Green Track -->
+                <div class="project-folder scroll-reveal" data-index="8">
+                    <div class="folder-tab">
+                        <span class="folder-index">08</span>
+                        <span class="folder-status">● HACKATHON</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.9C15.5 4.9 17 3.5 19 2c1 2 2 4.5 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">Data Analytics</span>
+                                <span class="folder-date">Dec 2025</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">Green Track</h3>
+                        <p class="folder-description">
+                            Makeathon Herne challenge — environmental analytics platform 
+                            with interactive dashboards, Docker deployment, and data visualization.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Analytics</span>
+                            <span class="tech-tag">Data Viz</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://github.com/Balaji1304/green-track" target="_blank" rel="noopener" class="folder-link" aria-label="View Green Track source code">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                Source Code
+                            </a>
+                            <a href="https://v0-green-track-dashboard-wireframes.vercel.app/" target="_blank" rel="noopener" class="folder-link folder-link-live" aria-label="View Green Track live demo">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 9: FleetLogix VMS -->
+                <div class="project-folder scroll-reveal" data-index="9">
+                    <div class="folder-tab">
+                        <span class="folder-index">09</span>
+                        <span class="folder-status">● DEPLOYED</span>
+                    </div>
+                    <div class="folder-content">
+                        <div class="folder-header">
+                            <div class="folder-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+                            <div class="folder-meta">
+                                <span class="folder-category">Full-Stack Logistics</span>
+                                <span class="folder-date">Mar 2026</span>
+                            </div>
+                        </div>
+                        <h3 class="folder-title">FleetLogix — Vehicle Management System</h3>
+                        <p class="folder-description">
+                            End-to-end fleet management platform for logistics companies — featuring vehicle tracking, 
+                            dispatch coordination, freight & express delivery management, and a secured admin dashboard 
+                            for real-time fleet operations.
+                        </p>
+                        <div class="folder-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Vite</span>
+                        </div>
+                        <div class="folder-actions">
+                            <a href="https://vmsys.netlify.app/" target="_blank" rel="noopener" class="folder-link folder-link-live" aria-label="View FleetLogix VMS live demo">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- CERTIFICATIONS & AWARDS -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="certifications" class="section certs-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">05 — Recognition</span>
+                <h2 class="section-title">Certifications<br>& Awards</h2>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Special Jury Award</h3>
+                        <span class="cert-org">INNOTHON 2024 — KCG College of Technology</span>
+                        <span class="cert-date">Jan 2024</span>
+                        <p class="cert-desc">Best startup with fully functional business model & web application at 35-hour hackathon</p>
+                    </div>
+                </div>
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">AWS Cloud Practitioner</h3>
+                        <span class="cert-org">Amazon Web Services (AWS Educate)</span>
+                        <span class="cert-date">Sep 2024</span>
+                        <p class="cert-desc">Cloud 101 — AWS cloud infrastructure & services foundations</p>
+                    </div>
+                </div>
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">Competitive Programming</h3>
+                        <span class="cert-org">Indian Institute of Technology (IIT) Palakkad</span>
+                        <span class="cert-date">Nov 2025</span>
+                        <p class="cert-desc">Intensive workshop: problem-solving, data structures & code optimization</p>
+                    </div>
+                </div>
+                <div class="cert-card scroll-reveal">
+                    <div class="cert-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                    <div class="cert-info">
+                        <h3 class="cert-title">telc Deutsch C1</h3>
+                        <span class="cert-org">telc Language Tests</span>
+                        <span class="cert-date">2024</span>
+                        <p class="cert-desc">Advanced German language proficiency — professional working level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- GITHUB TERMINAL SECTION -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="terminal" class="section terminal-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">06 — Live Feed</span>
+                <h2 class="section-title">Mainframe Terminal</h2>
+                <p class="section-subtitle">Real-time data stream from GitHub</p>
+            </div>
+            <div class="terminal-window scroll-reveal">
+                <div class="terminal-chrome">
+                    <div class="terminal-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <div class="terminal-title">balaji@mainframe ~ github-feed</div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line">
+                        <span class="t-prompt">balaji@mainframe:~$</span>
+                        <span class="t-command"> curl -s api.github.com/users/Balaji1304 | jq</span>
+                    </div>
+                    <div class="terminal-output" id="terminal-output">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+                <div class="terminal-scanline"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- CONTACT SECTION -->
+    <!-- ═══════════════════════════════════════ -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">07 — Contact</span>
+                <h2 class="section-title">Let's Build<br>Something Together</h2>
+                <p class="section-subtitle">Open to hackathons, internships, Werkstudent roles & collaborations</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card scroll-reveal" id="contact-email">
+                    <div class="contact-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div class="contact-card-label">Email</div>
+                    <a href="mailto:balajiloganathan1304@gmail.com" class="contact-card-value">balajiloganathan1304@gmail.com</a>
+                </div>
+                <div class="contact-card scroll-reveal" id="contact-github">
+                    <div class="contact-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </div>
+                    <div class="contact-card-label">GitHub</div>
+                    <a href="https://github.com/Balaji1304" target="_blank" rel="noopener" class="contact-card-value">@Balaji1304</a>
+                </div>
+                <div class="contact-card scroll-reveal" id="contact-linkedin">
+                    <div class="contact-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </div>
+                    <div class="contact-card-label">LinkedIn</div>
+                    <a href="https://www.linkedin.com/in/balajiloganathan1304" target="_blank" rel="noopener" class="contact-card-value">in/balajiloganathan1304</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>Designed & Built by Balaji Loganathan</span>
+            <span class="footer-divider">·</span>
+            <span id="footer-year">2026</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
